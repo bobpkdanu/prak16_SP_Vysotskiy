@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="prak16_SP_Vysotskiy/prak16_SP_Vysotskiy.vcxproj" />
+</Solution>
